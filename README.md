@@ -91,7 +91,7 @@ The official display name is **Tube Jumpers: Expanded**. Where a platform cannot
 
 </div>
 
-Once the 1.0.0 release is published, open its **Assets** section to download the appropriate package for your device. Extract the ZIP before running or installing the application.
+Open the published [version 1.0.0 release](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded/releases/tag/1.0.0) and select the appropriate package from its **Assets** section. Extract the ZIP before running or installing the application.
 
 | Release package | Contents |
 | --- | --- |
@@ -102,9 +102,19 @@ Once the 1.0.0 release is published, open its **Assets** section to download the
 | `TubeJumpers_Expanded_1.0.0_PC_Source.zip` | Desktop and web source code |
 | `TubeJumpers_Expanded_1.0.0_Mobile_Source.zip` | Mobile web and Android source code |
 | `TubeJumpers_Expanded_1.0.0_Switch_Source.zip` | Native C++ source and Switch build configuration |
-| `TubeJumpers_Expanded_1.0.0_GitHub_Source.zip` | Combined repository source tree |
-| `TubeJumpers_Expanded_1.0.0_Documentacao.zip` | Build documentation and recorded test evidence |
-| `SHA256SUMS.txt` | SHA-256 hashes for verifying the distributed ZIPs, if attached under this name |
+
+The SHA-256 manifest is available directly in the repository: [`SHA256SUMS.txt`](SHA256SUMS.txt).
+
+### Repository source and documentation
+
+The combined GitHub source and complete documentation are published directly in the `main` branch, rather than duplicated as release attachments.
+
+| Original archive | Published location |
+| --- | --- |
+| `TubeJumpers_Expanded_1.0.0_GitHub_Source.zip` | Repository root: [`pc/`](pc/), [`mobile/`](mobile/), [`switch/`](switch/), [`artwork/`](artwork/) and [`LICENSES/`](LICENSES/) |
+| `TubeJumpers_Expanded_1.0.0_Documentacao.zip` | [`doc/`](doc/) — build guides, release report and recorded test evidence |
+
+Both archive contents are incorporated into the repository. Their omission from the Release Assets is intentional. Use the repository's **Code → Download ZIP** option or clone the `main` branch to obtain the current combined source and documentation. The repository archive may include subsequent documentation updates and is not byte-identical to the original archived packages.
 
 The separate source archives are intended for developers and preservation. Normal players only need the application package for their platform.
 
@@ -248,11 +258,11 @@ TubeJumpers-Expanded/
 │   └── BUILD.md
 ├── switch/          Native C++, assets, dependencies and Switch build tools
 │   └── BUILD.md
-├── docs/            Repository publication instructions
+├── doc/             Build documentation, release report and test evidence
 └── LICENSES/         Component notices and attribution information
 ```
 
-Precompiled application ZIPs and full source archives belong in GitHub Releases rather than the regular Git source tree.
+GitHub Releases provides the four application packages and the three platform-specific source archives. The combined source and complete documentation are maintained directly in the `main` branch without duplicate ZIP attachments.
 
 ## Building from source
 
@@ -338,13 +348,16 @@ Open an [issue](../../issues) with the version, platform, device or OS, game mod
 | [`pc/BUILD.md`](pc/BUILD.md) | PC HTML regeneration and Electron packaging |
 | [`mobile/BUILD.md`](mobile/BUILD.md) | Mobile HTML, Android build and signing |
 | [`switch/BUILD.md`](switch/BUILD.md) | Native Switch toolchain and NRO compilation |
-| [`docs/PUBLICAR_GITHUB.md`](docs/PUBLICAR_GITHUB.md) | Repository and release publication workflow |
+| [`doc/PUBLICAR_GITHUB.md`](doc/PUBLICAR_GITHUB.md) | Repository and release publication workflow |
+| [`doc/RELATORIO.md`](doc/RELATORIO.md) | Release report and owner-approved physical-device validation |
+| [`doc/evidencias/BUILD_RESULT.json`](doc/evidencias/BUILD_RESULT.json) | Build results and hardware validation record |
+| [`doc/ARTEFATOS.md`](doc/ARTEFATOS.md) | Original archive checksums and distribution locations |
 | [`LICENSES/README.md`](LICENSES/README.md) | Component licensing overview |
 | [`LICENSES/HTML.md`](LICENSES/HTML.md) | Web implementation and asset notices |
 | [`LICENSES/Switch.md`](LICENSES/Switch.md) | Native implementation notices |
 | [`switch/LICENSES_AND_ATTRIBUTION.md`](switch/LICENSES_AND_ATTRIBUTION.md) | Switch dependency and original asset attribution |
 
-The separate documentation archive includes the release report, build results, test evidence and artifact checksums. See the [Releases page](../../releases) when published.
+The [documentation directory](doc/) contains the current release report, build results, test evidence and artifact records, including the owner's subsequent approval of the Android and Nintendo Switch physical-device tests. Download published application and platform-source packages from [Release 1.0.0](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded/releases/tag/1.0.0). Verify the original distributed ZIPs against [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ---
 

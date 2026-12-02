@@ -1,6 +1,14 @@
-# Publicar no GitHub
+# Publicação no GitHub
 
-1. Extraia GitHub_Source na raiz do repositório. Revise a licença de código próprio separadamente dos direitos sobre arte, áudio, fontes e demais assets. Preserve os avisos incluídos.
-2. Faça o commit da árvore de fontes. Use a tag `1.0.0` e crie uma release de mesmo nome.
-3. Anexe os ZIPs Windows, Android e Switch, o ZIP Linux quando fornecido, os três ZIPs de fonte por plataforma e o manifesto SHA-256. Use assets da release para os pacotes, pois os ZIPs não pertencem ao histórico de código.
-4. A chave PKCS#12 comunitária em Mobile Source e GitHub Source é deliberadamente publicável. Não inclua outras credenciais. Confirme que pretende publicar esta chave compartilhada antes de tornar a árvore pública.
+A versão 1.0.0 já está publicada. A distribuição oficial utiliza a [Release 1.0.0](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded/releases/tag/1.0.0) para os quatro pacotes de aplicação (Windows, Linux, Android e Nintendo Switch) e os três ZIPs de código-fonte por plataforma.
+
+## Conteúdo incorporado à branch main
+
+- O conteúdo do arquivo original `TubeJumpers_Expanded_1.0.0_GitHub_Source.zip` está incorporado à raiz do repositório, incluindo `pc/`, `mobile/`, `switch/`, `artwork/` e `LICENSES/`.
+- O conteúdo do arquivo original `TubeJumpers_Expanded_1.0.0_Documentacao.zip` está incorporado à pasta [`doc/`](./), incluindo guias de build, relatório e evidências.
+- A ausência desses dois ZIPs entre os anexos da Release é intencional: seus conteúdos são disponibilizados diretamente no repositório. O README e a documentação atual podem conter revisões posteriores aos arquivos originais.
+- O manifesto [`SHA256SUMS.txt`](../SHA256SUMS.txt) permanece na raiz e registra os hashes dos nove ZIPs originais, não os hashes dos arquivos extraídos ou do ZIP gerado pelo GitHub.
+
+## Manutenção futura
+
+Preserve a organização da branch `main`, os avisos de licenciamento e a distinção entre os pacotes de distribuição e os arquivos de fonte. Revise os direitos de código próprio separadamente dos direitos sobre arte, áudio, fontes e demais assets. A chave PKCS#12 comunitária fornecida no Mobile Source e no GitHub Source é deliberadamente compartilhável; não inclua outras credenciais. Não é necessário anexar cópias redundantes dos arquivos GitHub Source e Documentacao à Release 1.0.0.
