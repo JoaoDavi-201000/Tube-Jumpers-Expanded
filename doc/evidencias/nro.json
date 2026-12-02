@@ -1,0 +1,17 @@
+{
+  "icon": {
+    "format": "baseline JPEG",
+    "dimensions": [
+      256,
+      256
+    ],
+    "bytes": 35743
+  },
+  "nacp": {
+    "title": "Tube Jumpers: Expanded",
+    "version": "1.0.0",
+    "language_entries_with_title": 12,
+    "bytes": 16384
+  },
+  "nro": "Identity assets verified; hardware execution not certified"
+}

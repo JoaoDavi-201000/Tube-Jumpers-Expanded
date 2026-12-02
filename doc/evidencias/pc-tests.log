@@ -1,0 +1,412 @@
+TAP version 13
+# Subtest: classic_launch local trigger, dedupe, persistence
+ok 1 - classic_launch local trigger, dedupe, persistence
+  ---
+  duration_ms: 52.895335
+  type: 'test'
+  ...
+# Subtest: classic_launch below threshold / AI rejected
+ok 2 - classic_launch below threshold / AI rejected
+  ---
+  duration_ms: 5.861562
+  type: 'test'
+  ...
+# Subtest: classic_wave local trigger, dedupe, persistence
+ok 3 - classic_wave local trigger, dedupe, persistence
+  ---
+  duration_ms: 9.578793
+  type: 'test'
+  ...
+# Subtest: classic_wave below threshold / AI rejected
+ok 4 - classic_wave below threshold / AI rejected
+  ---
+  duration_ms: 5.728098
+  type: 'test'
+  ...
+# Subtest: classic_waves_10 local trigger, dedupe, persistence
+ok 5 - classic_waves_10 local trigger, dedupe, persistence
+  ---
+  duration_ms: 8.82849
+  type: 'test'
+  ...
+# Subtest: classic_waves_10 below threshold / AI rejected
+ok 6 - classic_waves_10 below threshold / AI rejected
+  ---
+  duration_ms: 6.575124
+  type: 'test'
+  ...
+# Subtest: classic_distance_100 local trigger, dedupe, persistence
+ok 7 - classic_distance_100 local trigger, dedupe, persistence
+  ---
+  duration_ms: 3.964209
+  type: 'test'
+  ...
+# Subtest: classic_distance_100 below threshold / AI rejected
+ok 8 - classic_distance_100 below threshold / AI rejected
+  ---
+  duration_ms: 4.522541
+  type: 'test'
+  ...
+# Subtest: classic_distance_250 local trigger, dedupe, persistence
+ok 9 - classic_distance_250 local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.914213
+  type: 'test'
+  ...
+# Subtest: classic_distance_250 below threshold / AI rejected
+ok 10 - classic_distance_250 below threshold / AI rejected
+  ---
+  duration_ms: 3.943009
+  type: 'test'
+  ...
+# Subtest: classic_shark local trigger, dedupe, persistence
+ok 11 - classic_shark local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.475838
+  type: 'test'
+  ...
+# Subtest: classic_shark below threshold / AI rejected
+ok 12 - classic_shark below threshold / AI rejected
+  ---
+  duration_ms: 2.263525
+  type: 'test'
+  ...
+# Subtest: classic_drone local trigger, dedupe, persistence
+ok 13 - classic_drone local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.452775
+  type: 'test'
+  ...
+# Subtest: classic_drone below threshold / AI rejected
+ok 14 - classic_drone below threshold / AI rejected
+  ---
+  duration_ms: 2.390406
+  type: 'test'
+  ...
+# Subtest: classic_ball local trigger, dedupe, persistence
+ok 15 - classic_ball local trigger, dedupe, persistence
+  ---
+  duration_ms: 5.132481
+  type: 'test'
+  ...
+# Subtest: classic_ball below threshold / AI rejected
+ok 16 - classic_ball below threshold / AI rejected
+  ---
+  duration_ms: 7.560379
+  type: 'test'
+  ...
+# Subtest: classic_survival_30 local trigger, dedupe, persistence
+ok 17 - classic_survival_30 local trigger, dedupe, persistence
+  ---
+  duration_ms: 3.046324
+  type: 'test'
+  ...
+# Subtest: classic_survival_30 below threshold / AI rejected
+ok 18 - classic_survival_30 below threshold / AI rejected
+  ---
+  duration_ms: 3.775861
+  type: 'test'
+  ...
+# Subtest: classic_victory local trigger, dedupe, persistence
+ok 19 - classic_victory local trigger, dedupe, persistence
+  ---
+  duration_ms: 14.002677
+  type: 'test'
+  ...
+# Subtest: classic_victory below threshold / AI rejected
+ok 20 - classic_victory below threshold / AI rejected
+  ---
+  duration_ms: 3.259239
+  type: 'test'
+  ...
+# Subtest: boat_launch local trigger, dedupe, persistence
+ok 21 - boat_launch local trigger, dedupe, persistence
+  ---
+  duration_ms: 3.57589
+  type: 'test'
+  ...
+# Subtest: boat_launch below threshold / AI rejected
+ok 22 - boat_launch below threshold / AI rejected
+  ---
+  duration_ms: 7.172371
+  type: 'test'
+  ...
+# Subtest: boat_wave local trigger, dedupe, persistence
+ok 23 - boat_wave local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.994569
+  type: 'test'
+  ...
+# Subtest: boat_wave below threshold / AI rejected
+ok 24 - boat_wave below threshold / AI rejected
+  ---
+  duration_ms: 2.462328
+  type: 'test'
+  ...
+# Subtest: boat_waves_10 local trigger, dedupe, persistence
+ok 25 - boat_waves_10 local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.47109
+  type: 'test'
+  ...
+# Subtest: boat_waves_10 below threshold / AI rejected
+ok 26 - boat_waves_10 below threshold / AI rejected
+  ---
+  duration_ms: 2.384525
+  type: 'test'
+  ...
+# Subtest: boat_distance_100 local trigger, dedupe, persistence
+ok 27 - boat_distance_100 local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.362888
+  type: 'test'
+  ...
+# Subtest: boat_distance_100 below threshold / AI rejected
+ok 28 - boat_distance_100 below threshold / AI rejected
+  ---
+  duration_ms: 2.133879
+  type: 'test'
+  ...
+# Subtest: boat_distance_250 local trigger, dedupe, persistence
+ok 29 - boat_distance_250 local trigger, dedupe, persistence
+  ---
+  duration_ms: 3.354951
+  type: 'test'
+  ...
+# Subtest: boat_distance_250 below threshold / AI rejected
+ok 30 - boat_distance_250 below threshold / AI rejected
+  ---
+  duration_ms: 3.222695
+  type: 'test'
+  ...
+# Subtest: boat_shark local trigger, dedupe, persistence
+ok 31 - boat_shark local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.444238
+  type: 'test'
+  ...
+# Subtest: boat_shark below threshold / AI rejected
+ok 32 - boat_shark below threshold / AI rejected
+  ---
+  duration_ms: 11.30194
+  type: 'test'
+  ...
+# Subtest: boat_drone local trigger, dedupe, persistence
+ok 33 - boat_drone local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.119231
+  type: 'test'
+  ...
+# Subtest: boat_drone below threshold / AI rejected
+ok 34 - boat_drone below threshold / AI rejected
+  ---
+  duration_ms: 2.022467
+  type: 'test'
+  ...
+# Subtest: boat_ball local trigger, dedupe, persistence
+ok 35 - boat_ball local trigger, dedupe, persistence
+  ---
+  duration_ms: 10.126955
+  type: 'test'
+  ...
+# Subtest: boat_ball below threshold / AI rejected
+ok 36 - boat_ball below threshold / AI rejected
+  ---
+  duration_ms: 2.038066
+  type: 'test'
+  ...
+# Subtest: boat_survival_30 local trigger, dedupe, persistence
+ok 37 - boat_survival_30 local trigger, dedupe, persistence
+  ---
+  duration_ms: 1.773382
+  type: 'test'
+  ...
+# Subtest: boat_survival_30 below threshold / AI rejected
+ok 38 - boat_survival_30 below threshold / AI rejected
+  ---
+  duration_ms: 1.726444
+  type: 'test'
+  ...
+# Subtest: one_boat_victory local trigger, dedupe, persistence
+ok 39 - one_boat_victory local trigger, dedupe, persistence
+  ---
+  duration_ms: 1.771269
+  type: 'test'
+  ...
+# Subtest: one_boat_victory below threshold / AI rejected
+ok 40 - one_boat_victory below threshold / AI rejected
+  ---
+  duration_ms: 1.580035
+  type: 'test'
+  ...
+# Subtest: fast_launch local trigger, dedupe, persistence
+ok 41 - fast_launch local trigger, dedupe, persistence
+  ---
+  duration_ms: 5.135933
+  type: 'test'
+  ...
+# Subtest: fast_launch below threshold / AI rejected
+ok 42 - fast_launch below threshold / AI rejected
+  ---
+  duration_ms: 5.24254
+  type: 'test'
+  ...
+# Subtest: fast_wave local trigger, dedupe, persistence
+ok 43 - fast_wave local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.505255
+  type: 'test'
+  ...
+# Subtest: fast_wave below threshold / AI rejected
+ok 44 - fast_wave below threshold / AI rejected
+  ---
+  duration_ms: 2.249698
+  type: 'test'
+  ...
+# Subtest: fast_waves_10 local trigger, dedupe, persistence
+ok 45 - fast_waves_10 local trigger, dedupe, persistence
+  ---
+  duration_ms: 11.802884
+  type: 'test'
+  ...
+# Subtest: fast_waves_10 below threshold / AI rejected
+ok 46 - fast_waves_10 below threshold / AI rejected
+  ---
+  duration_ms: 3.713452
+  type: 'test'
+  ...
+# Subtest: fast_distance_100 local trigger, dedupe, persistence
+ok 47 - fast_distance_100 local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.225452
+  type: 'test'
+  ...
+# Subtest: fast_distance_100 below threshold / AI rejected
+ok 48 - fast_distance_100 below threshold / AI rejected
+  ---
+  duration_ms: 2.372292
+  type: 'test'
+  ...
+# Subtest: fast_distance_250 local trigger, dedupe, persistence
+ok 49 - fast_distance_250 local trigger, dedupe, persistence
+  ---
+  duration_ms: 1.687098
+  type: 'test'
+  ...
+# Subtest: fast_distance_250 below threshold / AI rejected
+ok 50 - fast_distance_250 below threshold / AI rejected
+  ---
+  duration_ms: 2.058165
+  type: 'test'
+  ...
+# Subtest: fast_shark local trigger, dedupe, persistence
+ok 51 - fast_shark local trigger, dedupe, persistence
+  ---
+  duration_ms: 5.739416
+  type: 'test'
+  ...
+# Subtest: fast_shark below threshold / AI rejected
+ok 52 - fast_shark below threshold / AI rejected
+  ---
+  duration_ms: 3.494742
+  type: 'test'
+  ...
+# Subtest: fast_drone local trigger, dedupe, persistence
+ok 53 - fast_drone local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.199473
+  type: 'test'
+  ...
+# Subtest: fast_drone below threshold / AI rejected
+ok 54 - fast_drone below threshold / AI rejected
+  ---
+  duration_ms: 1.839047
+  type: 'test'
+  ...
+# Subtest: fast_ball local trigger, dedupe, persistence
+ok 55 - fast_ball local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.42409
+  type: 'test'
+  ...
+# Subtest: fast_ball below threshold / AI rejected
+ok 56 - fast_ball below threshold / AI rejected
+  ---
+  duration_ms: 1.923298
+  type: 'test'
+  ...
+# Subtest: fast_first_30_seconds local trigger, dedupe, persistence
+ok 57 - fast_first_30_seconds local trigger, dedupe, persistence
+  ---
+  duration_ms: 7.226267
+  type: 'test'
+  ...
+# Subtest: fast_first_30_seconds below threshold / AI rejected
+ok 58 - fast_first_30_seconds below threshold / AI rejected
+  ---
+  duration_ms: 6.135479
+  type: 'test'
+  ...
+# Subtest: fast_first_respawn local trigger, dedupe, persistence
+ok 59 - fast_first_respawn local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.011065
+  type: 'test'
+  ...
+# Subtest: fast_first_respawn below threshold / AI rejected
+ok 60 - fast_first_respawn below threshold / AI rejected
+  ---
+  duration_ms: 2.810885
+  type: 'test'
+  ...
+# Subtest: ocean_1000 local trigger, dedupe, persistence
+ok 61 - ocean_1000 local trigger, dedupe, persistence
+  ---
+  duration_ms: 2.600926
+  type: 'test'
+  ...
+# Subtest: ocean_1000 below threshold / AI rejected
+ok 62 - ocean_1000 below threshold / AI rejected
+  ---
+  duration_ms: 2.317227
+  type: 'test'
+  ...
+# Subtest: 31 unchanged objectives and all three translations
+ok 63 - 31 unchanged objectives and all three translations
+  ---
+  duration_ms: 0.758212
+  type: 'test'
+  ...
+# Subtest: existing settings/profiles/progress keep original keys, values and unlock dates
+ok 64 - existing settings/profiles/progress keep original keys, values and unlock dates
+  ---
+  duration_ms: 5.23677
+  type: 'test'
+  ...
+# Subtest: legacy v2 migration archives old objectives without granting invented new ones
+ok 65 - legacy v2 migration archives old objectives without granting invented new ones
+  ---
+  duration_ms: 0.605762
+  type: 'test'
+  ...
+# Subtest: corrupt/denied storage does not prevent local play
+ok 66 - corrupt/denied storage does not prevent local play
+  ---
+  duration_ms: 0.43126
+  type: 'test'
+  ...
+# Subtest: 1–4 local slots in all modes and fast AI respawn remains
+ok 67 - 1–4 local slots in all modes and fast AI respawn remains
+  ---
+  duration_ms: 52.239743
+  type: 'test'
+  ...
+1..67
+# tests 67
+# suites 0
+# pass 67
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 790.637607

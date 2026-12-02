@@ -1,0 +1,17 @@
+Test project /home/perei/tj-release-1.0.0/build-host
+    Start 1: original_F_and_accent_glyphs
+1/6 Test #1: original_F_and_accent_glyphs ...........   Passed    0.05 sec
+    Start 2: offline_storage_and_nintendo_input
+2/6 Test #2: offline_storage_and_nintendo_input .....   Passed    0.02 sec
+    Start 3: deadline_jitter_and_resume
+3/6 Test #3: deadline_jitter_and_resume .............   Passed    0.00 sec
+    Start 4: visual_motion_no_backstep_and_angle
+4/6 Test #4: visual_motion_no_backstep_and_angle ....   Passed    0.00 sec
+    Start 5: bounded_progress_queue_and_failure
+5/6 Test #5: bounded_progress_queue_and_failure .....   Passed    0.01 sec
+    Start 6: visual_observer_preserves_simulation
+6/6 Test #6: visual_observer_preserves_simulation ...   Passed    5.51 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   5.60 sec

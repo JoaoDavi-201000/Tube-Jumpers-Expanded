@@ -1,0 +1,39 @@
+{
+  "title": "Tube Jumpers: Expanded",
+  "version": "1.0.0",
+  "platforms": {
+    "Windows": {
+      "main": "TubeJumpers.exe",
+      "bytes": 235463680,
+      "sha256": "562112a546cc76f29ad9c151c08d7e2b4231825b4be841fd38c47a9310936831"
+    },
+    "Android": {
+      "main": "TubeJumpers.apk",
+      "bytes": 6032839,
+      "sha256": "614c96673c9fd08dc2777973206b28a095a718ca064e510898b78d95a20da51f"
+    },
+    "Switch": {
+      "main": "TubeJumpers.nro",
+      "bytes": 52154091,
+      "sha256": "fae214c80f5c9bf93178d829dffe4b22b1e416af78c9db27ee6f68ce49ee46fe"
+    },
+    "Linux": {
+      "main": "TubeJumpers",
+      "bytes": 220253400,
+      "sha256": "168e008a23f9cfa06d99858bd60f6d9434a928aabebec8f64a79beb95efae6c5"
+    }
+  },
+  "switchTests": {
+    "Ctest": 6,
+    "physicsExact": 24,
+    "ui": 79,
+    "achievements": 31,
+    "hardware": "NOT_RUN"
+  },
+  "sources": {
+    "windowsLinux": "PC_Source/desktop + PC_Source/web",
+    "android": "Mobile_Source/android + Mobile_Source/web",
+    "switch": "Switch_Source"
+  },
+  "inputs": "evidencias/inputs.sha256"
+}

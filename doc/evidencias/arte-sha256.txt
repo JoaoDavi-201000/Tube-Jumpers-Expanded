@@ -1,0 +1,2 @@
+23930258fca875e59f4ac8d61025dbe8de65250fb7bdec518adcc0e60c069354  artwork/logo.png
+0ce033e4eb7d0ea3bbee349f5a5055f5cf24a88f722bd87f5e31e867302f8f33  artwork/logo.ico

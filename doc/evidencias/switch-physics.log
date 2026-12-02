@@ -1,0 +1,25 @@
+classic-1-four EXACT maxPos 0.0 finalSame True
+classic-12345-four EXACT maxPos 0.0 finalSame True
+classic-4294967295-four EXACT maxPos 0.0 finalSame True
+classic-count-1 EXACT maxPos 0.0 finalSame True
+classic-count-2 EXACT maxPos 0.0 finalSame True
+classic-count-3 EXACT maxPos 0.0 finalSame True
+classic-pause-hazards EXACT maxPos 0.0 finalSame True
+oneBoat-1-four EXACT maxPos 0.0 finalSame True
+oneBoat-12345-four EXACT maxPos 0.0 finalSame True
+oneBoat-4294967295-four EXACT maxPos 0.0 finalSame True
+oneBoat-count-1 EXACT maxPos 0.0 finalSame True
+oneBoat-count-2 EXACT maxPos 0.0 finalSame True
+oneBoat-count-3 EXACT maxPos 0.0 finalSame True
+oneBoat-pause-hazards EXACT maxPos 0.0 finalSame True
+fast-1-four EXACT maxPos 0.0 finalSame True
+fast-12345-four EXACT maxPos 0.0 finalSame True
+fast-4294967295-four EXACT maxPos 0.0 finalSame True
+fast-count-1 EXACT maxPos 0.0 finalSame True
+fast-count-2 EXACT maxPos 0.0 finalSame True
+fast-count-3 EXACT maxPos 0.0 finalSame True
+fast-pause-hazards EXACT maxPos 0.0 finalSame True
+fast-respawn EXACT maxPos 0.0 finalSame True
+high-speed EXACT maxPos 0.0 finalSame True
+multiple-fixed-steps EXACT maxPos 0.0 finalSame True
+Recorded 24 cases
