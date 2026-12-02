@@ -1,0 +1,16 @@
+node_modules/
+.gradle/
+build/
+build-stage/
+dist/
+out/
+__pycache__/
+local.properties
+.env*
+*.apk
+*.nro
+*.exe
+*.zip
+*.jks
+*.p12
+!**/signing/community/tubejumpers-community.p12

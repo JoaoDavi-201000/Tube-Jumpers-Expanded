@@ -1,0 +1,1 @@
+A atribuição original e as licenças de terceiros permanecem em pc/web/documentacao/licencas, mobile/web/documentacao/licencas e switch/licenses. Consulte o proprietário sobre direitos dos assets e sobre licença do código próprio antes da publicação. A chave Android comunitária não concede direito sobre código ou assets.

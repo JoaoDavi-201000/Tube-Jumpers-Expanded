@@ -1,0 +1,379 @@
+[
+  {
+    "id": "classic-1-four",
+    "mode": "classic",
+    "seed": 1,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "classic-12345-four",
+    "mode": "classic",
+    "seed": 12345,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "classic-4294967295-four",
+    "mode": "classic",
+    "seed": 4294967295,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "classic-count-1",
+    "mode": "classic",
+    "seed": 42,
+    "count": 1,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "classic-count-2",
+    "mode": "classic",
+    "seed": 42,
+    "count": 2,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "classic-count-3",
+    "mode": "classic",
+    "seed": 42,
+    "count": 3,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "classic-pause-hazards",
+    "mode": "classic",
+    "seed": 2026,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1200,
+    "operations": [
+      {
+        "frame": 50,
+        "type": "pause"
+      },
+      {
+        "frame": 75,
+        "type": "resume"
+      },
+      {
+        "frame": 100,
+        "type": "spawnObject",
+        "index": 0
+      },
+      {
+        "frame": 120,
+        "type": "spawnObject",
+        "index": 1
+      },
+      {
+        "frame": 140,
+        "type": "spawnObject",
+        "index": 2
+      },
+      {
+        "frame": 160,
+        "type": "spawnObject",
+        "index": 3
+      },
+      {
+        "frame": 180,
+        "type": "spawnObject",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "oneBoat-1-four",
+    "mode": "oneBoat",
+    "seed": 1,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "oneBoat-12345-four",
+    "mode": "oneBoat",
+    "seed": 12345,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "oneBoat-4294967295-four",
+    "mode": "oneBoat",
+    "seed": 4294967295,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "oneBoat-count-1",
+    "mode": "oneBoat",
+    "seed": 42,
+    "count": 1,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "oneBoat-count-2",
+    "mode": "oneBoat",
+    "seed": 42,
+    "count": 2,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "oneBoat-count-3",
+    "mode": "oneBoat",
+    "seed": 42,
+    "count": 3,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "oneBoat-pause-hazards",
+    "mode": "oneBoat",
+    "seed": 2026,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1200,
+    "operations": [
+      {
+        "frame": 50,
+        "type": "pause"
+      },
+      {
+        "frame": 75,
+        "type": "resume"
+      },
+      {
+        "frame": 100,
+        "type": "spawnObject",
+        "index": 0
+      },
+      {
+        "frame": 120,
+        "type": "spawnObject",
+        "index": 1
+      },
+      {
+        "frame": 140,
+        "type": "spawnObject",
+        "index": 2
+      },
+      {
+        "frame": 160,
+        "type": "spawnObject",
+        "index": 3
+      },
+      {
+        "frame": 180,
+        "type": "spawnObject",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "fast-1-four",
+    "mode": "fast",
+    "seed": 1,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "fast-12345-four",
+    "mode": "fast",
+    "seed": 12345,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "fast-4294967295-four",
+    "mode": "fast",
+    "seed": 4294967295,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1000,
+    "sampleEvery": 1
+  },
+  {
+    "id": "fast-count-1",
+    "mode": "fast",
+    "seed": 42,
+    "count": 1,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "fast-count-2",
+    "mode": "fast",
+    "seed": 42,
+    "count": 2,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "fast-count-3",
+    "mode": "fast",
+    "seed": 42,
+    "count": 3,
+    "frames": 700,
+    "dt": 0.016666666666666666
+  },
+  {
+    "id": "fast-pause-hazards",
+    "mode": "fast",
+    "seed": 2026,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "frames": 1200,
+    "operations": [
+      {
+        "frame": 50,
+        "type": "pause"
+      },
+      {
+        "frame": 75,
+        "type": "resume"
+      },
+      {
+        "frame": 100,
+        "type": "spawnObject",
+        "index": 0
+      },
+      {
+        "frame": 120,
+        "type": "spawnObject",
+        "index": 1
+      },
+      {
+        "frame": 140,
+        "type": "spawnObject",
+        "index": 2
+      },
+      {
+        "frame": 160,
+        "type": "spawnObject",
+        "index": 3
+      },
+      {
+        "frame": 180,
+        "type": "spawnObject",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "id": "fast-respawn",
+    "protectOthers": true,
+    "mode": "fast",
+    "seed": 243,
+    "count": 4,
+    "ai": [
+      1,
+      2,
+      3
+    ],
+    "aiDifficulty": "hard",
+    "frames": 2200,
+    "operations": [
+      {
+        "frame": 50,
+        "type": "die",
+        "player": 0
+      }
+    ]
+  },
+  {
+    "id": "high-speed",
+    "mode": "classic",
+    "seed": 9,
+    "count": 2,
+    "frames": 400,
+    "operations": [
+      {
+        "frame": 25,
+        "type": "velocity",
+        "player": 1,
+        "value": {
+          "x": 120,
+          "y": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "multiple-fixed-steps",
+    "mode": "oneBoat",
+    "seed": 10,
+    "count": 4,
+    "frames": 500,
+    "dt": 0.1
+  }
+]

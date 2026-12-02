@@ -1,0 +1,9 @@
+{
+  "name": "tubejumpers-expanded",
+  "productName": "Tube Jumpers: Expanded",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {"build:windows":"node package.cjs win32","build:linux":"node package.cjs linux"},
+  "devDependencies": {"@electron/packager":"19.0.2", "electron":"42.11.18"}
+}

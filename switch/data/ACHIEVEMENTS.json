@@ -1,0 +1,250 @@
+[
+  {
+    "id": "classic_launch",
+    "mode": "classic",
+    "metric": "launch",
+    "counter": "classic:launch",
+    "target": 1,
+    "rarity": "common"
+  },
+  {
+    "id": "classic_wave",
+    "mode": "classic",
+    "metric": "waves",
+    "counter": "classic:waves",
+    "target": 1,
+    "rarity": "common"
+  },
+  {
+    "id": "classic_waves_10",
+    "mode": "classic",
+    "metric": "waves",
+    "counter": "classic:waves",
+    "target": 10,
+    "rarity": "rare"
+  },
+  {
+    "id": "classic_distance_100",
+    "mode": "classic",
+    "metric": "distance",
+    "counter": "classic:distance",
+    "target": 100,
+    "rarity": "common"
+  },
+  {
+    "id": "classic_distance_250",
+    "mode": "classic",
+    "metric": "distance",
+    "counter": "classic:distance",
+    "target": 250,
+    "rarity": "rare"
+  },
+  {
+    "id": "classic_shark",
+    "mode": "classic",
+    "metric": "sharks",
+    "counter": "classic:sharks",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "classic_drone",
+    "mode": "classic",
+    "metric": "drones",
+    "counter": "classic:drones",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "classic_ball",
+    "mode": "classic",
+    "metric": "balls",
+    "counter": "classic:balls",
+    "target": 1,
+    "rarity": "rare"
+  },
+  {
+    "id": "classic_survival_30",
+    "mode": "classic",
+    "metric": "seconds",
+    "counter": "classic:seconds",
+    "target": 30,
+    "rarity": "common"
+  },
+  {
+    "id": "classic_victory",
+    "mode": "classic",
+    "metric": "wins",
+    "counter": "classic:wins",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "boat_launch",
+    "mode": "oneBoat",
+    "metric": "launch",
+    "counter": "oneBoat:launch",
+    "target": 1,
+    "rarity": "common"
+  },
+  {
+    "id": "boat_wave",
+    "mode": "oneBoat",
+    "metric": "waves",
+    "counter": "oneBoat:waves",
+    "target": 1,
+    "rarity": "common"
+  },
+  {
+    "id": "boat_waves_10",
+    "mode": "oneBoat",
+    "metric": "waves",
+    "counter": "oneBoat:waves",
+    "target": 10,
+    "rarity": "rare"
+  },
+  {
+    "id": "boat_distance_100",
+    "mode": "oneBoat",
+    "metric": "distance",
+    "counter": "oneBoat:distance",
+    "target": 100,
+    "rarity": "common"
+  },
+  {
+    "id": "boat_distance_250",
+    "mode": "oneBoat",
+    "metric": "distance",
+    "counter": "oneBoat:distance",
+    "target": 250,
+    "rarity": "rare"
+  },
+  {
+    "id": "boat_shark",
+    "mode": "oneBoat",
+    "metric": "sharks",
+    "counter": "oneBoat:sharks",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "boat_drone",
+    "mode": "oneBoat",
+    "metric": "drones",
+    "counter": "oneBoat:drones",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "boat_ball",
+    "mode": "oneBoat",
+    "metric": "balls",
+    "counter": "oneBoat:balls",
+    "target": 1,
+    "rarity": "rare"
+  },
+  {
+    "id": "boat_survival_30",
+    "mode": "oneBoat",
+    "metric": "seconds",
+    "counter": "oneBoat:seconds",
+    "target": 30,
+    "rarity": "common"
+  },
+  {
+    "id": "one_boat_victory",
+    "mode": "oneBoat",
+    "metric": "wins",
+    "counter": "oneBoat:wins",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "fast_launch",
+    "mode": "fast",
+    "metric": "launch",
+    "counter": "fast:launch",
+    "target": 1,
+    "rarity": "common"
+  },
+  {
+    "id": "fast_wave",
+    "mode": "fast",
+    "metric": "waves",
+    "counter": "fast:waves",
+    "target": 1,
+    "rarity": "common"
+  },
+  {
+    "id": "fast_waves_10",
+    "mode": "fast",
+    "metric": "waves",
+    "counter": "fast:waves",
+    "target": 10,
+    "rarity": "rare"
+  },
+  {
+    "id": "fast_distance_100",
+    "mode": "fast",
+    "metric": "distance",
+    "counter": "fast:distance",
+    "target": 100,
+    "rarity": "common"
+  },
+  {
+    "id": "fast_distance_250",
+    "mode": "fast",
+    "metric": "distance",
+    "counter": "fast:distance",
+    "target": 250,
+    "rarity": "rare"
+  },
+  {
+    "id": "fast_shark",
+    "mode": "fast",
+    "metric": "sharks",
+    "counter": "fast:sharks",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "fast_drone",
+    "mode": "fast",
+    "metric": "drones",
+    "counter": "fast:drones",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "fast_ball",
+    "mode": "fast",
+    "metric": "balls",
+    "counter": "fast:balls",
+    "target": 1,
+    "rarity": "rare"
+  },
+  {
+    "id": "fast_first_30_seconds",
+    "mode": "fast",
+    "metric": "seconds",
+    "counter": "fast:seconds",
+    "target": 30,
+    "rarity": "common"
+  },
+  {
+    "id": "fast_first_respawn",
+    "mode": "fast",
+    "metric": "respawns",
+    "counter": "fast:respawns",
+    "target": 1,
+    "rarity": "epic"
+  },
+  {
+    "id": "ocean_1000",
+    "mode": "any",
+    "metric": "distance",
+    "counter": "validDistance",
+    "target": 1000,
+    "rarity": "mythic"
+  }
+]

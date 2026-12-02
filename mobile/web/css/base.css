@@ -1,0 +1,10 @@
+@font-face { font-family: Flappy; src: url('../assets/fonts/Flappy-Bird.ttf') format('truetype'); font-display: block; }
+* { box-sizing: border-box; }
+html, body, #stage { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: #3ec8d1; font-family: Flappy, sans-serif; }
+#game { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#ui { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; }
+#loading { position: absolute; inset: 0; display: grid; place-items: center; color: white; background: #3ec8d1; font: 32px Flappy; padding: 30px; text-align: center; }
+
+/* Dynamic mobile viewport without altering the canvas/world coordinate system. */
+#stage{height:100vh;height:100dvh;position:relative;}

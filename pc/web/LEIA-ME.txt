@@ -1,0 +1,2 @@
+Tube Jumpers: Expanded 1.0.0
+Abra index.html no navegador. A página usa os recursos locais incluídos. Os saves do navegador e do aplicativo podem pertencer a perfis diferentes.

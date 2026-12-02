@@ -1,0 +1,30 @@
+plugins { id 'com.android.application' version '8.9.3' }
+android {
+    namespace 'com.tubejumpers.expanded'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    defaultConfig {
+        applicationId 'com.tubejumpers.expanded'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+    signingConfigs {
+        release {
+            def custom = System.getenv('TJ_SIGNING_STORE')
+            storeFile = custom ? file(custom) : rootProject.file('signing/community/tubejumpers-community.p12')
+            storePassword = custom ? System.getenv('TJ_SIGNING_PASSWORD') : 'tubejumpers-community'
+            keyAlias = custom ? System.getenv('TJ_SIGNING_ALIAS') : 'tubejumpers-community'
+            keyPassword = custom ? System.getenv('TJ_SIGNING_KEY_PASSWORD') : 'tubejumpers-community'
+        }
+    }
+    buildTypes { release { debuggable false; signingConfig signingConfigs.release } }
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/game'))
+}
+def stageGame = tasks.register('stageGame', Sync) {
+    from(rootProject.file('../web/index.html'))
+    into(layout.buildDirectory.dir('generated/game'))
+}
+tasks.named('preBuild').configure { dependsOn(stageGame) }

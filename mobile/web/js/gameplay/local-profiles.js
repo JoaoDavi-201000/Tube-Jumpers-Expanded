@@ -1,0 +1,5 @@
+import { validateName } from '../security/player-name.js';
+export class Profiles {
+ constructor(storage){this.storage=storage;const rows=storage.read('tubejumpers.expanded.profiles',[]);this.rows=Array.isArray(rows)?rows.filter(p=>p&&typeof p.id==='string'&&/^[\da-f-]{36}$/i.test(p.id)&&validateName(p.displayName).ok).slice(0,32):[];}
+ bind(slot,index){if(slot.type==='ai')return null;let profile=slot.profileId?this.rows.find(p=>p.id===slot.profileId):this.rows.find(p=>p.localIndex===index&&p.displayName===slot.name);if(!profile){profile={id:typeof slot.profileId==='string'&&/^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i.test(slot.profileId)?slot.profileId:crypto.randomUUID(),displayName:slot.name,preferredColor:slot.color,localIndex:index,createdAt:new Date().toISOString()};this.rows.push(profile);}profile.displayName=slot.name;profile.preferredColor=slot.color;slot.profileId=profile.id;this.storage.write('tubejumpers.expanded.profiles',this.rows.slice(-32));return profile;}
+}
