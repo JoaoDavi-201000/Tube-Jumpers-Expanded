@@ -314,18 +314,18 @@ The generated executable is `switch/build-switch/TubeJumpers.nro`. A successful 
 
 ## Release status and known limits
 
-The following summarizes the test evidence recorded in the 1.0.0 release documentation, not a new test run performed for this README.
+The following summarizes the original 1.0.0 build and test evidence together with the subsequent physical-device validation reported by the project owner.
 
 | Target | Recorded validation |
 | --- | --- |
 | Windows | Real Windows x64 launch, menu, keyboard gameplay and preference persistence |
 | Linux | Ubuntu 26.04 x86-64 under WSLg; basic gameplay and preference persistence |
-| Android | Android 15 API 35 emulator; landscape launch, airplane-mode operation, touch gameplay, persistence and same-key update |
+| Android | Android 15 API 35 emulator; landscape launch, airplane-mode operation, touch gameplay, persistence and same-key update. **Physical Android device: approved by the project owner.** |
 | Web | Edge with network access blocked; 67 local tests per edition recorded |
-| Nintendo Switch | AArch64 release build, NRO metadata and RomFS resource checks; fresh physical validation pending in the release report |
+| Nintendo Switch | AArch64 release build, NRO metadata and RomFS resource checks. **Physical Nintendo Switch: approved by the project owner.** |
 | Native gameplay tests | 6 host CTest tests, 24 exact physics comparison scenarios, 79 interface checks and 31 achievement comparisons recorded |
 
-Earlier Switch builds were used on real hardware during development. The final 1.0.0 report does not certify console frame rate, controller behavior or save persistence on the physical device. Android physical-device audio, simultaneous touch behavior and broader device compatibility are likewise not established by the emulator results. No universal compatibility or fixed-FPS guarantee is made.
+The project owner subsequently tested version 1.0.0 on both a physical Nintendo Switch and a physical Android device and reported successful operation, approving both platforms. This owner-reported validation supplements the original build-session evidence. Device-specific measurements, detailed feature-by-feature results and performance benchmarks were not provided. No universal compatibility or fixed-FPS guarantee is made.
 
 ### Reporting problems
 

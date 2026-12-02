@@ -28,7 +28,15 @@
     "physicsExact": 24,
     "ui": 79,
     "achievements": 31,
-    "hardware": "NOT_RUN"
+    "hardware": "PASS_OWNER_REPORTED",
+    "hardwareAtBuild": "NOT_RUN"
+  },
+  "ownerHardwareValidation": {
+    "version": "1.0.0",
+    "source": "Project owner reported successful testing on both physical devices",
+    "Nintendo Switch": "PASS_OWNER_REPORTED",
+    "Android": "PASS_OWNER_REPORTED",
+    "scope": "Successful operation and owner approval; detailed test cases and performance measurements were not supplied"
   },
   "sources": {
     "windowsLinux": "PC_Source/desktop + PC_Source/web",
